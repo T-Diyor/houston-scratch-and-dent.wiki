@@ -1,0 +1,6 @@
+[houston scratch and dent](https://solocenter.com/ ) Have you at any point been driving down the road making the most of your music and considering the things that you should do or chatting on the telephone and after that you hit a major pothole and that takes you back to the real world? You wonder what sort of harm you simply did to your vehicle. Possibly you live in a city or a community that the joke is that you realize that you are back in that town because of the streets and how uneven they are. 
+
+Perhaps the streets are not rough, however when you go to the school or the open stores you wonder where you can truly stop. There are no lines to manage you to stop and vehicles are left everywhere. Perhaps the lines are absent on the streets in your general vicinity. More than likely you have encountered the uneven streets or the absence of stripes some place. 
+
+You may ponder when somebody will get out and fix those things. Obviously, it isn't your concern to get it fixed, however you need it fixed rapidly so you don't need to stress over the harm that will be done to your vehicle. In the end those split up streets can make harm your vehicle. For other people, they may choose to quit heading off to specific stores due to not needing their vehicle scratched or gouged because of vehicles leaving every single diverse bearing. 
+
